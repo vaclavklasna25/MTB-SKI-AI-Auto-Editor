@@ -1,0 +1,45 @@
+{
+  "mode": "SKI",
+  "duration": 30,
+  "fps": 60,
+  "width": 1080,
+  "height": 1920,
+  "clips": [
+    {
+      "file": "20261212_095305000_iOS.MOV",
+      "start": 0,
+      "end": 5,
+      "speed": 1.0
+    },
+    {
+      "file": "20261212_102106000_iOS.MOV",
+      "start": 0,
+      "end": 4,
+      "speed": 1.0
+    },
+    {
+      "file": "20261212_115735000_iOS.MOV",
+      "start": 0,
+      "end": 8,
+      "speed": 1.0
+    },
+    {
+      "file": "20261212_115921000_iOS.MOV",
+      "start": 0,
+      "end": 7,
+      "speed": 1.0
+    },
+    {
+      "file": "20261212_121034000_iOS.MOV",
+      "start": 0,
+      "end": 3,
+      "speed": 1.0
+    },
+    {
+      "file": "20261212_121120000_iOS.MOV",
+      "start": 0,
+      "end": 3,
+      "speed": 1.0
+    }
+  ]
+}

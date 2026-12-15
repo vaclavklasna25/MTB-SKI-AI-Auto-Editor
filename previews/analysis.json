@@ -1,0 +1,125 @@
+{
+  "interval": 1.0,
+  "videos": [
+    {
+      "id": "V1",
+      "file": "20261212_095305000_iOS.MOV",
+      "duration": 7.25,
+      "fps": 59.96,
+      "width": 1080,
+      "height": 1920,
+      "orientation": "vertical",
+      "has_audio": true,
+      "frames_dir": "previews/V1/frames",
+      "contact_sheets": [
+        {
+          "file": "previews/V1/sheet_01.jpg",
+          "t_start": 0.0,
+          "t_end": 6.0,
+          "frames": 7
+        }
+      ]
+    },
+    {
+      "id": "V2",
+      "file": "20261212_102106000_iOS.MOV",
+      "duration": 5.37,
+      "fps": 59.96,
+      "width": 1080,
+      "height": 1920,
+      "orientation": "vertical",
+      "has_audio": true,
+      "frames_dir": "previews/V2/frames",
+      "contact_sheets": [
+        {
+          "file": "previews/V2/sheet_01.jpg",
+          "t_start": 0.0,
+          "t_end": 4.0,
+          "frames": 5
+        }
+      ]
+    },
+    {
+      "id": "V3",
+      "file": "20261212_115735000_iOS.MOV",
+      "duration": 12.11,
+      "fps": 59.93,
+      "width": 1080,
+      "height": 1920,
+      "orientation": "vertical",
+      "has_audio": true,
+      "frames_dir": "previews/V3/frames",
+      "contact_sheets": [
+        {
+          "file": "previews/V3/sheet_01.jpg",
+          "t_start": 0.0,
+          "t_end": 11.0,
+          "frames": 12
+        }
+      ]
+    },
+    {
+      "id": "V4",
+      "file": "20261212_115921000_iOS.MOV",
+      "duration": 18.84,
+      "fps": 59.91,
+      "width": 1080,
+      "height": 1920,
+      "orientation": "vertical",
+      "has_audio": true,
+      "frames_dir": "previews/V4/frames",
+      "contact_sheets": [
+        {
+          "file": "previews/V4/sheet_01.jpg",
+          "t_start": 0.0,
+          "t_end": 17.0,
+          "frames": 18
+        },
+        {
+          "file": "previews/V4/sheet_02.jpg",
+          "t_start": 18.0,
+          "t_end": 18.0,
+          "frames": 1
+        }
+      ]
+    },
+    {
+      "id": "V5",
+      "file": "20261212_121034000_iOS.MOV",
+      "duration": 5.44,
+      "fps": 59.96,
+      "width": 1920,
+      "height": 1080,
+      "orientation": "horizontal",
+      "has_audio": true,
+      "frames_dir": "previews/V5/frames",
+      "contact_sheets": [
+        {
+          "file": "previews/V5/sheet_01.jpg",
+          "t_start": 0.0,
+          "t_end": 4.0,
+          "frames": 5
+        }
+      ]
+    },
+    {
+      "id": "V6",
+      "file": "20261212_121120000_iOS.MOV",
+      "duration": 4.04,
+      "fps": 59.98,
+      "width": 1080,
+      "height": 1920,
+      "orientation": "vertical",
+      "has_audio": true,
+      "frames_dir": "previews/V6/frames",
+      "contact_sheets": [
+        {
+          "file": "previews/V6/sheet_01.jpg",
+          "t_start": 0.0,
+          "t_end": 3.0,
+          "frames": 4
+        }
+      ]
+    }
+  ]
+}
